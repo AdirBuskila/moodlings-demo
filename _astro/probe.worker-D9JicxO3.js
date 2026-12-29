@@ -1,0 +1,1 @@
+(function(){let e=new OffscreenCanvas(1,1).getContext(`webgl2`),t=0;function n(){let r=performance.now();if(e?.getError(),t=performance.now()-r<4?t+1:0,e&&t<3&&r<1500)return void setTimeout(n,16);postMessage(!!e),e?.getExtension(`WEBGL_lose_context`)?.loseContext()}n()})();

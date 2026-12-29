@@ -1,0 +1,1 @@
+import{t}from"./atom.CBlwLpQZ.js";var e=`moodlings:room`,n=t(typeof document<`u`&&document.documentElement.dataset.room===`day`?`day`:`evening`);function r(t){document.documentElement.dataset.room=t;try{localStorage.setItem(e,t)}catch{}n.set(t)}export{e as n,r,n as t};
