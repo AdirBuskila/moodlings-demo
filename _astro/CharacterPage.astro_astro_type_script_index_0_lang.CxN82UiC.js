@@ -1,0 +1,1 @@
+import{t}from"./types.A1hyWFMu.js";import{o as e,t as n}from"./design.CnsV89gE.js";e(t.find(t=>t===document.documentElement.dataset.character)),n.subscribe(({shade:t})=>{for(let e of document.querySelectorAll(`[data-with-shade]`))e.hidden=e.dataset.withShade!==t});
